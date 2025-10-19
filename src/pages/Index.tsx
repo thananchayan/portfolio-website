@@ -65,7 +65,6 @@ const Index = () => {
         "SVM",
         "Decision Tree",
       ],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -74,7 +73,7 @@ const Index = () => {
         "CNN with TensorFlow/Keras to identify tomato diseases from images; reached 95% accuracy to support early detection for farmers.",
       image: projectBeta,
       tags: ["Deep Learning", "TensorFlow", "Keras", "CNN", "Computer Vision"],
-      liveUrl: "#",
+      liveUrl: "https://plant-disease-classifier-ui.onrender.com/",
       sourceUrl: "#",
     },
     {
@@ -83,7 +82,6 @@ const Index = () => {
         "Full‑stack CRUD app for signup/login, ticket booking, and admin match management. React frontend + Spring Boot REST API + MySQL.",
       image: projectGamma,
       tags: ["React", "Spring Boot", "MySQL", "REST API", "Bootstrap"],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -92,7 +90,6 @@ const Index = () => {
         "C++ application that finds shortest travel paths and optimal trip order using Graph data structures and Dijkstra's algorithm.",
       image: projectAlpha,
       tags: ["C++", "Graphs", "Dijkstra", "Algorithms", "Data Structures"],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -101,7 +98,6 @@ const Index = () => {
         "End‑to‑end database design: requirements, ER + class diagrams, and 2NF schema in MySQL with optimized CRUD and query performance.",
       image: projectBeta,
       tags: ["MySQL", "Database Design", "ER Diagram", "Normalization", "SQL"],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -110,7 +106,6 @@ const Index = () => {
         "WPF desktop CRUD app with MVVM to manage students and results; includes automatic GPA calculation and local persistence.",
       image: projectGamma,
       tags: ["WPF", "C#", "MVVM", "SQLite", "Desktop"],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -119,7 +114,6 @@ const Index = () => {
         "Client‑server group chat using Java Sockets and Swing GUI. Multithreaded server manages clients, broadcasting, files (Base64), and images.",
       image: projectAlpha,
       tags: ["Java", "Sockets", "Swing", "Multithreading", "Networking"],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -136,7 +130,6 @@ const Index = () => {
         "Spring Boot",
         "CI/CD",
       ],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -154,7 +147,6 @@ const Index = () => {
         "React",
         "Material‑UI",
       ],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -163,7 +155,6 @@ const Index = () => {
         "Frontend developer on a full‑stack platform for solar products and services: responsive React UI, catalog, cart, and multi‑step checkout integrated with Spring Boot APIs.",
       image: projectAlpha,
       tags: ["React", "E‑commerce", "UI/UX", "Spring Boot", "REST API"],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -183,7 +174,6 @@ const Index = () => {
         "Docker",
         "CI",
       ],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -203,7 +193,6 @@ const Index = () => {
         "Prometheus",
         "Grafana",
       ],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -212,7 +201,6 @@ const Index = () => {
         "Java Swing client with custom protocol; AES‑encrypted messaging, per‑peer session keys, and a multithreaded TCP server for concurrent chat and user broadcasts.",
       image: projectAlpha,
       tags: ["Java", "Swing", "AES", "Sockets", "Security", "Multithreading"],
-      liveUrl: "#",
       sourceUrl: "#",
     },
     {
@@ -228,7 +216,6 @@ const Index = () => {
         "IPFS",
         "Web3",
       ],
-      liveUrl: "#",
       sourceUrl: "#",
     },
   ];
@@ -431,20 +418,24 @@ const Index = () => {
                     ))}
                   </div>
                   <div className="flex gap-4 pt-2">
-                    <a
-                      href={project.liveUrl}
-                      className="flex items-center gap-1 text-sm text-primary hover:underline"
-                    >
-                      <ExternalLink size={16} />
-                      Live Demo
-                    </a>
-                    <a
-                      href={project.sourceUrl}
-                      className="flex items-center gap-1 text-sm text-primary hover:underline"
-                    >
-                      <Github size={16} />
-                      Source Code
-                    </a>
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        className="flex items-center gap-1 text-sm text-primary hover:underline"
+                      >
+                        <ExternalLink size={16} />
+                        Live Demo
+                      </a>
+                    )}
+                    {project.sourceUrl && (
+                      <a
+                        href={project.sourceUrl}
+                        className="flex items-center gap-1 text-sm text-primary hover:underline"
+                      >
+                        <Github size={16} />
+                        Source Code
+                      </a>
+                    )}
                   </div>
                 </div>
               </Card>
