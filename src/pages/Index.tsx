@@ -1,5 +1,15 @@
 import { useState } from "react";
-import { Menu, X, Mail, Github, Linkedin, Twitter, ExternalLink, Copy, Check } from "lucide-react";
+import {
+  Menu,
+  X,
+  Mail,
+  Github,
+  Linkedin,
+  Twitter,
+  ExternalLink,
+  Copy,
+  Check,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -21,66 +31,232 @@ const Index = () => {
   };
 
   const copyEmail = () => {
-    navigator.clipboard.writeText("your.email@example.com");
+    navigator.clipboard.writeText("thananchayan26@gmail.com");
     setEmailCopied(true);
     setTimeout(() => setEmailCopied(false), 2000);
   };
 
   const skills = [
-    "HTML", "CSS", "JavaScript", "TypeScript", "React", "Node.js",
-    "Python", "Tailwind CSS", "Git", "Figma", "REST APIs", "MongoDB"
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Node.js",
+    "Python",
+    "Tailwind CSS",
+    "Git",
+    "Figma",
+    "REST APIs",
+    "MongoDB",
   ];
 
   const projects = [
     {
-      title: "Project Alpha",
-      description: "A full-stack web application built with React and Node.js, featuring real-time data synchronization and user authentication.",
+      title: "Crop Yield Prediction (3rd Year ML)",
+      description:
+        "Built models to predict crop yield using crop type, country, rainfall, and temperature. Tuned Decision Tree Regressor (0.93) and SVM (0.95).",
       image: projectAlpha,
-      tags: ["React", "Node.js", "MongoDB", "Socket.io"],
+      tags: [
+        "Machine Learning",
+        "Python",
+        "Scikit-Learn",
+        "Pandas",
+        "SVM",
+        "Decision Tree",
+      ],
       liveUrl: "#",
-      sourceUrl: "#"
+      sourceUrl: "#",
     },
     {
-      title: "Project Beta",
-      description: "An elegant e-commerce platform with advanced filtering, cart management, and payment integration using modern technologies.",
+      title: "Tomato Disease Classification (DL)",
+      description:
+        "CNN with TensorFlow/Keras to identify tomato diseases from images; reached 95% accuracy to support early detection for farmers.",
       image: projectBeta,
-      tags: ["TypeScript", "Next.js", "Stripe", "PostgreSQL"],
+      tags: ["Deep Learning", "TensorFlow", "Keras", "CNN", "Computer Vision"],
       liveUrl: "#",
-      sourceUrl: "#"
+      sourceUrl: "#",
     },
     {
-      title: "Project Gamma",
-      description: "A responsive mobile-first design system and component library built to streamline development workflows and ensure consistency.",
+      title: "Cricket Match Ticket Booking Website",
+      description:
+        "Full‑stack CRUD app for signup/login, ticket booking, and admin match management. React frontend + Spring Boot REST API + MySQL.",
       image: projectGamma,
-      tags: ["React", "Tailwind CSS", "Storybook", "Design System"],
+      tags: ["React", "Spring Boot", "MySQL", "REST API", "Bootstrap"],
       liveUrl: "#",
-      sourceUrl: "#"
-    }
+      sourceUrl: "#",
+    },
+    {
+      title: "Travel Planner (DSA)",
+      description:
+        "C++ application that finds shortest travel paths and optimal trip order using Graph data structures and Dijkstra's algorithm.",
+      image: projectAlpha,
+      tags: ["C++", "Graphs", "Dijkstra", "Algorithms", "Data Structures"],
+      liveUrl: "#",
+      sourceUrl: "#",
+    },
+    {
+      title: "Garment Factory Management System",
+      description:
+        "End‑to‑end database design: requirements, ER + class diagrams, and 2NF schema in MySQL with optimized CRUD and query performance.",
+      image: projectBeta,
+      tags: ["MySQL", "Database Design", "ER Diagram", "Normalization", "SQL"],
+      liveUrl: "#",
+      sourceUrl: "#",
+    },
+    {
+      title: "Student Management System (WPF)",
+      description:
+        "WPF desktop CRUD app with MVVM to manage students and results; includes automatic GPA calculation and local persistence.",
+      image: projectGamma,
+      tags: ["WPF", "C#", "MVVM", "SQLite", "Desktop"],
+      liveUrl: "#",
+      sourceUrl: "#",
+    },
+    {
+      title: "Java LAN Group Chat Application",
+      description:
+        "Client‑server group chat using Java Sockets and Swing GUI. Multithreaded server manages clients, broadcasting, files (Base64), and images.",
+      image: projectAlpha,
+      tags: ["Java", "Sockets", "Swing", "Multithreading", "Networking"],
+      liveUrl: "#",
+      sourceUrl: "#",
+    },
+    {
+      title: "Automated CI/CD for Full‑Stack App",
+      description:
+        "Jenkins pipeline automating build, test, and deployment. Dockerized React (Nginx) and Spring Boot; orchestrated with Docker Compose.",
+      image: projectBeta,
+      tags: [
+        "Jenkins",
+        "Docker",
+        "Docker Compose",
+        "React",
+        "Nginx",
+        "Spring Boot",
+        "CI/CD",
+      ],
+      liveUrl: "#",
+      sourceUrl: "#",
+    },
+    {
+      title: "Skin Cancer Detection (Semester 6 AI)",
+      description:
+        "TensorFlow/Keras CNN for melanoma vs. non‑melanoma with tf.data & augmentation; React app for drag‑and‑drop predictions; serverless GCP inference (Flask CF) with FastAPI proxy.",
+      image: projectGamma,
+      tags: [
+        "TensorFlow",
+        "Keras",
+        "CNN",
+        "Flask",
+        "FastAPI",
+        "GCP",
+        "React",
+        "Material‑UI",
+      ],
+      liveUrl: "#",
+      sourceUrl: "#",
+    },
+    {
+      title: "SEVO SMART TECH Marketing & E‑commerce",
+      description:
+        "Frontend developer on a full‑stack platform for solar products and services: responsive React UI, catalog, cart, and multi‑step checkout integrated with Spring Boot APIs.",
+      image: projectAlpha,
+      tags: ["React", "E‑commerce", "UI/UX", "Spring Boot", "REST API"],
+      liveUrl: "#",
+      sourceUrl: "#",
+    },
+    {
+      title: "AI‑Powered Resume Analyzer",
+      description:
+        "FastAPI backend extracts PDF (pdfplumber), preprocesses (NLTK), and uses LoRA‑fine‑tuned Gemma‑3 (PEFT) to generate summaries, skills, and role; PostgreSQL persistence and React UI.",
+      image: projectBeta,
+      tags: [
+        "FastAPI",
+        "Python",
+        "NLTK",
+        "pdfplumber",
+        "Hugging Face",
+        "PEFT",
+        "LoRA",
+        "PostgreSQL",
+        "Docker",
+        "CI",
+      ],
+      liveUrl: "#",
+      sourceUrl: "#",
+    },
+    {
+      title: "CricTicketHub (Cloud‑Native Ticket Platform)",
+      description:
+        "Microservices with Spring Boot, Spring Cloud Gateway, Eureka; JWT security and async notifications via RabbitMQ; CI/CD with GitHub Actions; observability with Prometheus + Grafana.",
+      image: projectGamma,
+      tags: [
+        "Spring Boot",
+        "Spring Cloud",
+        "Gateway",
+        "Eureka",
+        "JWT",
+        "RabbitMQ",
+        "Docker",
+        "GitHub Actions",
+        "Prometheus",
+        "Grafana",
+      ],
+      liveUrl: "#",
+      sourceUrl: "#",
+    },
+    {
+      title: "Secure Encrypted Messaging App",
+      description:
+        "Java Swing client with custom protocol; AES‑encrypted messaging, per‑peer session keys, and a multithreaded TCP server for concurrent chat and user broadcasts.",
+      image: projectAlpha,
+      tags: ["Java", "Swing", "AES", "Sockets", "Security", "Multithreading"],
+      liveUrl: "#",
+      sourceUrl: "#",
+    },
+    {
+      title: "Secure Results Management on Blockchain (FYP)",
+      description:
+        "Decentralized results management on Ethereum with Solidity smart contracts; IPFS for transcript storage (CID on‑chain); role‑based access, 2‑step email verification, and QR verification.",
+      image: projectBeta,
+      tags: [
+        "Blockchain",
+        "Ethereum",
+        "Solidity",
+        "Smart Contracts",
+        "IPFS",
+        "Web3",
+      ],
+      liveUrl: "#",
+      sourceUrl: "#",
+    },
   ];
 
   const experience = [
     {
-      title: "Front-End Developer",
-      company: "Tech Solutions Inc.",
-      location: "Remote",
-      period: "Jan 2022 - Present",
+      title: "G.C.E A/L (Advanced Level)",
+      company: "Mu/Mallavi Central College National School",
+      location: "Mullaitivu, Sri Lanka",
+      period: "Completed 2019",
       responsibilities: [
-        "Developed and maintained responsive web applications using React and TypeScript",
-        "Collaborated with design teams to implement pixel-perfect UI/UX designs",
-        "Improved application performance by 40% through code optimization and lazy loading"
-      ]
+        "Achieved an 'A' grade in Combined Mathematics.",
+        "Achieved an 'A' grade in Chemistry.",
+        "Achieved a 'B' grade in Physics.",
+      ],
     },
     {
-      title: "Junior Web Developer",
-      company: "Digital Innovations Ltd.",
-      location: "San Francisco, CA",
-      period: "Jun 2020 - Dec 2021",
+      title: "Software Engineer - Internship",
+      company: "Invicta Innovations (Pvt) Ltd",
+      location: "Jaffna, Sri Lanka",
+      period: "July 2024 - January 2025",
       responsibilities: [
-        "Built interactive user interfaces using modern JavaScript frameworks",
-        "Worked closely with backend developers to integrate RESTful APIs",
-        "Participated in code reviews and contributed to team best practices"
-      ]
-    }
+        "Developed and enhanced RESTful APIs using Spring Boot for key modules in a Hotel Management System and a Defect Tracker, implementing business logic and validation rules.",
+        "Contributed to full-stack development on two enterprise projects, working on backend services with Spring Boot and frontend interfaces using ReactJS and React Native.",
+        "Implemented real-time notification features using WebSocket and secured endpoints with JWT-based Role-Based Access Control (RBAC) in the Semita Defect Tracker.",
+        "Actively participated in the full software development lifecycle, including bug fixing, database management with PostgreSQL, and resolving QA-raised defects to improve system stability.",
+      ],
+    },
   ];
 
   return (
@@ -89,8 +265,10 @@ const Index = () => {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
-            <a href="#" className="text-xl font-bold text-primary">Your Name</a>
-            
+            <a href="#" className="text-xl font-bold text-primary">
+              Thavamohan Thananchayan
+            </a>
+
             {/* Desktop Navigation */}
             <div className="hidden md:flex space-x-8">
               {["About", "Projects", "Experience", "Contact"].map((item) => (
@@ -136,14 +314,18 @@ const Index = () => {
       <section className="pt-32 pb-20 px-4 sm:px-6 lg:px-8">
         <div className="container mx-auto max-w-4xl text-center animate-slide-up">
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-4 bg-gradient-to-r from-primary via-cyan-400 to-primary bg-clip-text text-transparent">
-            Your Name
+            Thavamohan Thananchayan
           </h1>
           <p className="text-xl sm:text-2xl text-muted-foreground mb-6">
-            Software Developer & Lifelong Learner
+            Computer Engineering Undergraduate · University of Ruhuna
           </p>
           <p className="text-base sm:text-lg text-foreground/80 mb-8 max-w-2xl mx-auto leading-relaxed">
-            Passionate about creating elegant solutions to complex problems. I build modern web applications 
-            that are fast, accessible, and delightful to use.
+            I'm a Computer Engineering undergraduate with a deep passion for
+            Machine Learning, Artificial Intelligence, and software development.
+            I am driven to innovate by analyzing complex datasets and building
+            intelligent systems that solve real-world problems. As a motivated
+            intern, I am eager to apply my skills and enthusiasm to a dynamic
+            team.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Button
@@ -170,7 +352,7 @@ const Index = () => {
         <div className="container mx-auto max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="flex justify-center animate-fade-in">
-              <div className="w-72 h-72 rounded-full overflow-hidden border-4 border-primary/30 shadow-lg">
+              <div className="w-80 h-80 rounded-full overflow-hidden border-4 border-primary/30 shadow-lg">
                 <img
                   src={profileImage}
                   alt="Profile"
@@ -179,19 +361,21 @@ const Index = () => {
               </div>
             </div>
             <div className="space-y-6 animate-slide-up">
-              <h2 className="text-3xl sm:text-4xl font-bold text-primary">About Me</h2>
+              <h2 className="text-3xl sm:text-4xl font-bold text-primary">
+                About Me
+              </h2>
               <p className="text-foreground/90 leading-relaxed">
-                I'm a passionate software developer with a love for clean code and innovative solutions. 
-                My journey in tech started with curiosity and has evolved into a career dedicated to 
-                building impactful digital experiences.
+                As a dedicated student pursuing a B.Sc. in Computer Engineering
+                at the University of Ruhuna with a current GPA of 3.46, my
+                academic journey has fueled my passion for technology. I thrive
+                on turning complex problems into elegant solutions, particularly
+                in the realm of artificial intelligence.
               </p>
-              <p className="text-foreground/90 leading-relaxed">
-                When I'm not coding, you'll find me exploring new technologies, contributing to open-source 
-                projects, or sharing knowledge with the developer community. I believe in continuous learning 
-                and staying at the forefront of web development trends.
-              </p>
+              
               <div>
-                <h3 className="text-xl font-semibold mb-4 text-primary">Skills</h3>
+                <h3 className="text-xl font-semibold mb-4 text-primary">
+                  Skills
+                </h3>
                 <div className="flex flex-wrap gap-2">
                   {skills.map((skill) => (
                     <Badge
@@ -229,7 +413,9 @@ const Index = () => {
                   />
                 </div>
                 <div className="p-6 space-y-4">
-                  <h3 className="text-xl font-bold text-foreground">{project.title}</h3>
+                  <h3 className="text-xl font-bold text-foreground">
+                    {project.title}
+                  </h3>
                   <p className="text-sm text-foreground/70 leading-relaxed">
                     {project.description}
                   </p>
@@ -268,7 +454,10 @@ const Index = () => {
       </section>
 
       {/* Experience Section */}
-      <section id="experience" className="py-20 px-4 sm:px-6 lg:px-8 bg-card/30">
+      <section
+        id="experience"
+        className="py-20 px-4 sm:px-6 lg:px-8 bg-card/30"
+      >
         <div className="container mx-auto max-w-4xl">
           <h2 className="text-3xl sm:text-4xl font-bold text-center mb-12 text-primary">
             Career Journey
@@ -281,14 +470,21 @@ const Index = () => {
               >
                 <div className="absolute -left-2 top-0 w-4 h-4 rounded-full bg-primary animate-glow" />
                 <Card className="p-6 bg-card border-border hover:border-primary/30 transition-all">
-                  <h3 className="text-xl font-bold text-foreground mb-1">{job.title}</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-1">
+                    {job.title}
+                  </h3>
                   <p className="text-primary font-medium mb-1">
                     {job.company} | {job.location}
                   </p>
-                  <p className="text-sm text-muted-foreground mb-4">{job.period}</p>
+                  <p className="text-sm text-muted-foreground mb-4">
+                    {job.period}
+                  </p>
                   <ul className="space-y-2">
                     {job.responsibilities.map((item, i) => (
-                      <li key={i} className="text-sm text-foreground/80 flex items-start">
+                      <li
+                        key={i}
+                        className="text-sm text-foreground/80 flex items-start"
+                      >
                         <span className="text-primary mr-2">▸</span>
                         {item}
                       </li>
@@ -308,7 +504,7 @@ const Index = () => {
             Let's Connect
           </h2>
           <p className="text-lg text-foreground/80 mb-12 max-w-2xl mx-auto">
-            I'm always open to new opportunities and interesting conversations. 
+            I'm always open to new opportunities and interesting conversations.
             Feel free to reach out through any of these channels!
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
@@ -317,14 +513,24 @@ const Index = () => {
               onClick={copyEmail}
               className="bg-primary hover:bg-primary/90 text-primary-foreground"
             >
-              {emailCopied ? <Check className="mr-2" size={18} /> : <Mail className="mr-2" size={18} />}
+              {emailCopied ? (
+                <Check className="mr-2" size={18} />
+              ) : (
+                <Mail className="mr-2" size={18} />
+              )}
               {emailCopied ? "Email Copied!" : "Copy Email"}
             </Button>
             <Button
               size="lg"
               variant="outline"
               className="border-primary/50 text-primary hover:bg-primary/10"
-              onClick={() => window.open("https://linkedin.com", "_blank")}
+              onClick={() =>
+                window.open(
+                  "https://www.linkedin.com/in/thavamohan-thananchayan/",
+                  "_blank",
+                  "noopener,noreferrer"
+                )
+              }
             >
               <Linkedin className="mr-2" size={18} />
               LinkedIn
@@ -333,19 +539,12 @@ const Index = () => {
               size="lg"
               variant="outline"
               className="border-primary/50 text-primary hover:bg-primary/10"
-              onClick={() => window.open("https://github.com", "_blank")}
+              onClick={() =>
+                window.open("https://github.com/thananchayan", "_blank")
+              }
             >
               <Github className="mr-2" size={18} />
               GitHub
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="border-primary/50 text-primary hover:bg-primary/10"
-              onClick={() => window.open("https://twitter.com", "_blank")}
-            >
-              <Twitter className="mr-2" size={18} />
-              Twitter
             </Button>
           </div>
         </div>
@@ -354,7 +553,7 @@ const Index = () => {
       {/* Footer */}
       <footer className="py-8 px-4 border-t border-border">
         <div className="container mx-auto text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Your Name. All Rights Reserved.
+          © {new Date().getFullYear()} Thananchayan. All Rights Reserved.
         </div>
       </footer>
     </div>
