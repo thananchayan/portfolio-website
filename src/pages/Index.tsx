@@ -170,7 +170,7 @@ const Index = () => {
         <div className="container mx-auto max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="flex justify-center animate-fade-in">
-              <div className="w-64 h-64 rounded-full overflow-hidden border-4 border-primary/30 shadow-lg">
+              <div className="w-72 h-72 rounded-full overflow-hidden border-4 border-primary/30 shadow-lg">
                 <img
                   src={profileImage}
                   alt="Profile"
