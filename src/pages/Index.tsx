@@ -77,6 +77,26 @@ const Index = () => {
       sourceUrl: "#",
     },
     {
+      title: "Plant Leaf Disease Detection System (7th Semester Computer Vision)",
+      description:
+        "TensorFlow/Keras CNN trained on 38.6k-image PlantVillage subset (21 classes), achieving 94.6% test accuracy and 0.947 macro F1-score; deployed via FastAPI/Flask REST API with preprocessing and confidence scores; React web (drag-and-drop) and React Native (Expo) clients for multi-platform access.",
+      image: projectGamma,
+      tags: [
+        "TensorFlow",
+        "Keras",
+        "CNN",
+        "Computer Vision",
+        "FastAPI",
+        "Flask",
+        "React",
+        "React Native",
+        "Python",
+        "GCP",
+      ],
+      liveUrl: "https://plant-disease-classifier-ui.onrender.com/",
+      sourceUrl: "#",
+    },
+    {
       title: "Cricket Match Ticket Booking Website",
       description:
         "Full‑stack CRUD app for signup/login, ticket booking, and admin match management. React frontend + Spring Boot REST API + MySQL.",
