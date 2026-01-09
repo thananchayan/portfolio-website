@@ -17,6 +17,20 @@ import profileImage from "@/assets/profile.jpg";
 import projectAlpha from "@/assets/project-alpha.jpg";
 import projectBeta from "@/assets/project-beta.jpg";
 import projectGamma from "@/assets/project-gamma.jpg";
+import projectSrms from "@/assets/projectSrms.png";
+import plantdisease from "@/assets/plantDisease.png"
+import databaseimg from "@/assets/db.jpg"
+import cricket from "@/assets/cricket.png"
+import crop from "@/assets/Crop_yield_prediction.png"
+import travelPlanner from "@/assets/travel_planner.png"
+import sms from "@/assets/student_management_system.png"
+import chatapp from "@/assets/chat_app.png"
+import cicd from "@/assets/Automated_CI-CD.png"
+import skincancer from "@/assets/skin_cancer_detection.png"
+import sevo from "@/assets/sevosmart.png"
+import resume from "@/assets/resume_analyzer.png"
+import devcric from "@/assets/cricket_dev.png"
+import messagapp from "@/assets/secure_message_app.png"
 
 const Index = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -53,10 +67,31 @@ const Index = () => {
 
   const projects = [
     {
+      title: "Secure Results Management System (Final Year Project)",
+      description:
+        "Engineered a secure academic results management system leveraging Ethereum smart contracts and IPFS for immutable transcript storage. Implemented multi-level approval workflows, JWT-based RBAC, audit logging, and QR-code verification for trusted result validation.",
+      image: projectSrms,
+      tags: [
+        "Blockchain",
+        "Ethereum",
+        "Smart Contracts",
+        "Solidity",
+        "Spring Boot",
+        "REST API",
+        "React",
+        "PostgreSQL",
+        "IPFS",
+        "JWT",
+        "RBAC",
+        "QR Code",
+      ],
+      sourceUrl: "#",
+    },
+    {
       title: "Crop Yield Prediction (3rd Year ML)",
       description:
         "Built models to predict crop yield using crop type, country, rainfall, and temperature. Tuned Decision Tree Regressor (0.93) and SVM (0.95).",
-      image: projectAlpha,
+      image: crop,
       tags: [
         "Machine Learning",
         "Python",
@@ -68,19 +103,11 @@ const Index = () => {
       sourceUrl: "#",
     },
     {
-      title: "Tomato Disease Classification (DL)",
-      description:
-        "CNN with TensorFlow/Keras to identify tomato diseases from images; reached 95% accuracy to support early detection for farmers.",
-      image: projectBeta,
-      tags: ["Deep Learning", "TensorFlow", "Keras", "CNN", "Computer Vision"],
-      liveUrl: "https://plant-disease-classifier-ui.onrender.com/",
-      sourceUrl: "#",
-    },
-    {
-      title: "Plant Leaf Disease Detection System (7th Semester Computer Vision)",
+      title:
+        "Plant Leaf Disease Detection System (7th Semester Computer Vision)",
       description:
         "TensorFlow/Keras CNN trained on 38.6k-image PlantVillage subset (21 classes), achieving 94.6% test accuracy and 0.947 macro F1-score; deployed via FastAPI/Flask REST API with preprocessing and confidence scores; React web (drag-and-drop) and React Native (Expo) clients for multi-platform access.",
-      image: projectGamma,
+      image: plantdisease,
       tags: [
         "TensorFlow",
         "Keras",
@@ -100,7 +127,7 @@ const Index = () => {
       title: "Cricket Match Ticket Booking Website",
       description:
         "Full‑stack CRUD app for signup/login, ticket booking, and admin match management. React frontend + Spring Boot REST API + MySQL.",
-      image: projectGamma,
+      image: cricket,
       tags: ["React", "Spring Boot", "MySQL", "REST API", "Bootstrap"],
       sourceUrl: "#",
     },
@@ -108,7 +135,7 @@ const Index = () => {
       title: "Travel Planner (DSA)",
       description:
         "C++ application that finds shortest travel paths and optimal trip order using Graph data structures and Dijkstra's algorithm.",
-      image: projectAlpha,
+      image: travelPlanner,
       tags: ["C++", "Graphs", "Dijkstra", "Algorithms", "Data Structures"],
       sourceUrl: "#",
     },
@@ -116,7 +143,7 @@ const Index = () => {
       title: "Garment Factory Management System",
       description:
         "End‑to‑end database design: requirements, ER + class diagrams, and 2NF schema in MySQL with optimized CRUD and query performance.",
-      image: projectBeta,
+      image: databaseimg,
       tags: ["MySQL", "Database Design", "ER Diagram", "Normalization", "SQL"],
       sourceUrl: "#",
     },
@@ -124,7 +151,7 @@ const Index = () => {
       title: "Student Management System (WPF)",
       description:
         "WPF desktop CRUD app with MVVM to manage students and results; includes automatic GPA calculation and local persistence.",
-      image: projectGamma,
+      image: sms,
       tags: ["WPF", "C#", "MVVM", "SQLite", "Desktop"],
       sourceUrl: "#",
     },
@@ -132,7 +159,7 @@ const Index = () => {
       title: "Java LAN Group Chat Application",
       description:
         "Client‑server group chat using Java Sockets and Swing GUI. Multithreaded server manages clients, broadcasting, files (Base64), and images.",
-      image: projectAlpha,
+      image: chatapp,
       tags: ["Java", "Sockets", "Swing", "Multithreading", "Networking"],
       sourceUrl: "#",
     },
@@ -140,7 +167,7 @@ const Index = () => {
       title: "Automated CI/CD for Full‑Stack App",
       description:
         "Jenkins pipeline automating build, test, and deployment. Dockerized React (Nginx) and Spring Boot; orchestrated with Docker Compose.",
-      image: projectBeta,
+      image: cicd,
       tags: [
         "Jenkins",
         "Docker",
@@ -156,7 +183,7 @@ const Index = () => {
       title: "Skin Cancer Detection (Semester 6 AI)",
       description:
         "TensorFlow/Keras CNN for melanoma vs. non‑melanoma with tf.data & augmentation; React app for drag‑and‑drop predictions; serverless GCP inference (Flask CF) with FastAPI proxy.",
-      image: projectGamma,
+      image: skincancer,
       tags: [
         "TensorFlow",
         "Keras",
@@ -173,7 +200,7 @@ const Index = () => {
       title: "SEVO SMART TECH Marketing & E‑commerce",
       description:
         "Frontend developer on a full‑stack platform for solar products and services: responsive React UI, catalog, cart, and multi‑step checkout integrated with Spring Boot APIs.",
-      image: projectAlpha,
+      image: sevo,
       tags: ["React", "E‑commerce", "UI/UX", "Spring Boot", "REST API"],
       sourceUrl: "#",
     },
@@ -181,7 +208,7 @@ const Index = () => {
       title: "AI‑Powered Resume Analyzer",
       description:
         "FastAPI backend extracts PDF (pdfplumber), preprocesses (NLTK), and uses LoRA‑fine‑tuned Gemma‑3 (PEFT) to generate summaries, skills, and role; PostgreSQL persistence and React UI.",
-      image: projectBeta,
+      image: resume,
       tags: [
         "FastAPI",
         "Python",
@@ -200,7 +227,7 @@ const Index = () => {
       title: "CricTicketHub (Cloud‑Native Ticket Platform)",
       description:
         "Microservices with Spring Boot, Spring Cloud Gateway, Eureka; JWT security and async notifications via RabbitMQ; CI/CD with GitHub Actions; observability with Prometheus + Grafana.",
-      image: projectGamma,
+      image: devcric,
       tags: [
         "Spring Boot",
         "Spring Cloud",
@@ -219,25 +246,10 @@ const Index = () => {
       title: "Secure Encrypted Messaging App",
       description:
         "Java Swing client with custom protocol; AES‑encrypted messaging, per‑peer session keys, and a multithreaded TCP server for concurrent chat and user broadcasts.",
-      image: projectAlpha,
+      image: messagapp,
       tags: ["Java", "Swing", "AES", "Sockets", "Security", "Multithreading"],
       sourceUrl: "#",
-    },
-    {
-      title: "Secure Results Management on Blockchain (FYP)",
-      description:
-        "Decentralized results management on Ethereum with Solidity smart contracts; IPFS for transcript storage (CID on‑chain); role‑based access, 2‑step email verification, and QR verification.",
-      image: projectBeta,
-      tags: [
-        "Blockchain",
-        "Ethereum",
-        "Solidity",
-        "Smart Contracts",
-        "IPFS",
-        "Web3",
-      ],
-      sourceUrl: "#",
-    },
+    }
   ];
 
   const experience = [
@@ -378,7 +390,7 @@ const Index = () => {
                 on turning complex problems into elegant solutions, particularly
                 in the realm of artificial intelligence.
               </p>
-              
+
               <div>
                 <h3 className="text-xl font-semibold mb-4 text-primary">
                   Skills
