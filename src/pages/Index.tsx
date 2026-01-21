@@ -9,6 +9,9 @@ import {
   ExternalLink,
   Copy,
   Check,
+  FileText,
+  Download,
+  CheckCircle2,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -35,6 +38,13 @@ import messagapp from "@/assets/secure_message_app.png"
 const Index = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [emailCopied, setEmailCopied] = useState(false);
+  const navigationItems = ["About", "Projects", "Experience", "Resume", "Contact"];
+  const resumeUrl = "/Thavamohan-Thananchayan-Resume.pdf";
+  const resumeHighlights = [
+    "6+ months contributing Spring Boot and React features for enterprise projects at Invicta Innovations.",
+    "Final year blockchain platform with Ethereum, smart contracts, IPFS, and secure approval workflows.",
+    "Hands-on machine learning work spanning TensorFlow/Keras CNNs, FastAPI services, and MLOps deployments.",
+  ];
 
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
@@ -290,7 +300,7 @@ const Index = () => {
 
             {/* Desktop Navigation */}
             <div className="hidden md:flex space-x-8">
-              {["About", "Projects", "Experience", "Contact"].map((item) => (
+              {navigationItems.map((item) => (
                 <button
                   key={item}
                   onClick={() => scrollToSection(item.toLowerCase())}
@@ -315,7 +325,7 @@ const Index = () => {
         {mobileMenuOpen && (
           <div className="md:hidden bg-card border-t border-border animate-fade-in">
             <div className="container mx-auto px-4 py-4 space-y-2">
-              {["About", "Projects", "Experience", "Contact"].map((item) => (
+              {navigationItems.map((item) => (
                 <button
                   key={item}
                   onClick={() => scrollToSection(item.toLowerCase())}
@@ -361,6 +371,17 @@ const Index = () => {
               className="w-full sm:w-auto border-primary/50 text-primary hover:bg-primary/10"
             >
               Get In Touch
+            </Button>
+            <Button
+              size="lg"
+              variant="secondary"
+              className="w-full sm:w-auto border border-primary/40 bg-primary/10 text-primary hover:bg-primary/20"
+              asChild
+            >
+              <a href={resumeUrl} target="_blank" rel="noopener noreferrer">
+                <FileText className="mr-2" size={18} />
+                View CV
+              </a>
             </Button>
           </div>
         </div>
@@ -409,6 +430,79 @@ const Index = () => {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Resume Section */}
+      <section id="resume" className="py-20 px-4 sm:px-6 lg:px-8 bg-card/10">
+        <div className="container mx-auto max-w-6xl">
+          <div className="text-center mb-12 space-y-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-primary">Resume</h2>
+            <p className="text-foreground/80 max-w-3xl mx-auto">
+              Download a concise snapshot of my experience, education, and highlighted projects. The PDF is always up to
+              date so recruiters can quickly review the exact same information showcased on this site.
+            </p>
+          </div>
+          <Card className="p-6 sm:p-10 bg-card border-border shadow-xl">
+            <div className="grid md:grid-cols-2 gap-8 items-start">
+              <div className="space-y-6">
+                <div>
+                  <h3 className="text-2xl font-semibold text-primary mb-4">Highlights</h3>
+                  <ul className="space-y-4">
+                    {resumeHighlights.map((highlight, index) => (
+                      <li key={index} className="flex items-start text-sm text-foreground/80">
+                        <CheckCircle2 className="text-primary mr-3 mt-0.5" size={20} />
+                        <span>{highlight}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="flex flex-wrap gap-4">
+                  <Button
+                    size="lg"
+                    className="bg-primary text-primary-foreground hover:bg-primary/90 w-full sm:w-auto"
+                    asChild
+                  >
+                    <a href={resumeUrl} target="_blank" rel="noopener noreferrer">
+                      <FileText className="mr-2" size={18} />
+                      View Resume
+                    </a>
+                  </Button>
+                  <Button
+                    size="lg"
+                    variant="outline"
+                    className="border-primary/50 text-primary hover:bg-primary/10 w-full sm:w-auto"
+                    asChild
+                  >
+                    <a href={resumeUrl} download>
+                      <Download className="mr-2" size={18} />
+                      Download PDF
+                    </a>
+                  </Button>
+                </div>
+              </div>
+              <div className="bg-background rounded-2xl border border-border shadow-lg overflow-hidden">
+                <iframe
+                  src={`${resumeUrl}#view=FitH`}
+                  title="Thavamohan Thananchayan Resume Preview"
+                  className="w-full h-[420px]"
+                  loading="lazy"
+                />
+                <div className="p-4 border-t border-border text-xs text-muted-foreground text-center">
+                  Preview not loading?{" "}
+                  <a
+                    href={resumeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary font-semibold hover:underline"
+                  >
+                    Open the PDF in a new tab
+                  </a>
+                  .
+                </div>
+              </div>
+            </div>
+          </Card>
         </div>
       </section>
 
