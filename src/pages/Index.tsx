@@ -21,24 +21,31 @@ import projectAlpha from "@/assets/project-alpha.jpg";
 import projectBeta from "@/assets/project-beta.jpg";
 import projectGamma from "@/assets/project-gamma.jpg";
 import projectSrms from "@/assets/projectSrms.png";
-import plantdisease from "@/assets/plantDisease.png"
-import databaseimg from "@/assets/db.jpg"
-import cricket from "@/assets/cricket.png"
-import crop from "@/assets/Crop_yield_prediction.png"
-import travelPlanner from "@/assets/travel_planner.png"
-import sms from "@/assets/student_management_system.png"
-import chatapp from "@/assets/chat_app.png"
-import cicd from "@/assets/Automated_CI-CD.png"
-import skincancer from "@/assets/skin_cancer_detection.png"
-import sevo from "@/assets/sevosmart.png"
-import resume from "@/assets/resume_analyzer.png"
-import devcric from "@/assets/cricket_dev.png"
-import messagapp from "@/assets/secure_message_app.png"
+import plantdisease from "@/assets/plantDisease.png";
+import databaseimg from "@/assets/db.jpg";
+import projectQABot from "@/assets/projectQABot.png";
+import cricket from "@/assets/cricket.png";
+import crop from "@/assets/Crop_yield_prediction.png";
+import travelPlanner from "@/assets/travel_planner.png";
+import sms from "@/assets/student_management_system.png";
+import chatapp from "@/assets/chat_app.png";
+import cicd from "@/assets/Automated_CI-CD.png";
+import skincancer from "@/assets/skin_cancer_detection.png";
+import sevo from "@/assets/sevosmart.png";
+import resume from "@/assets/resume_analyzer.png";
+import devcric from "@/assets/cricket_dev.png";
+import messagapp from "@/assets/secure_message_app.png";
 
 const Index = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [emailCopied, setEmailCopied] = useState(false);
-  const navigationItems = ["About", "Projects", "Experience", "Resume", "Contact"];
+  const navigationItems = [
+    "About",
+    "Projects",
+    "Experience",
+    "Resume",
+    "Contact",
+  ];
   const resumeUrl = "/Thavamohan-Thananchayan-Resume.pdf";
   const resumeHighlights = [
     "6+ months contributing Spring Boot and React features for enterprise projects at Invicta Innovations.",
@@ -140,6 +147,30 @@ const Index = () => {
       image: cricket,
       tags: ["React", "Spring Boot", "MySQL", "REST API", "Bootstrap"],
       sourceUrl: "#",
+    },
+    {
+      title: "AI Document Question Answering Bot",
+      description:
+        "Built a Retrieval-Augmented Generation (RAG) based AI application that enables users to upload PDF documents and ask questions in natural language. Implemented semantic search using Hugging Face embeddings and ChromaDB, and generated context-aware responses with Google Gemini 2.5 Flash. Developed a React frontend and FastAPI backend, and deployed the application using Render and Hugging Face Spaces.",
+      image: projectQABot,
+      tags: [
+        "Generative AI",
+        "RAG",
+        "LangChain",
+        "Python",
+        "FastAPI",
+        "React",
+        "Vite",
+        "ChromaDB",
+        "Google Gemini",
+        "Sentence Transformers",
+        "Semantic Search",
+        "Hugging Face",
+        "Render",
+        "REST API",
+      ],
+      sourceUrl: "https://huggingface.co/spaces/thananchayan/ai-document-qa-backend",
+      liveUrl: "https://qa-bot-frontend.onrender.com",
     },
     {
       title: "Travel Planner (DSA)",
@@ -259,7 +290,7 @@ const Index = () => {
       image: messagapp,
       tags: ["Java", "Swing", "AES", "Sockets", "Security", "Multithreading"],
       sourceUrl: "#",
-    }
+    },
   ];
 
   const experience = [
@@ -437,21 +468,33 @@ const Index = () => {
       <section id="resume" className="py-20 px-4 sm:px-6 lg:px-8 bg-card/10">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12 space-y-4">
-            <h2 className="text-3xl sm:text-4xl font-bold text-primary">Resume</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-primary">
+              Resume
+            </h2>
             <p className="text-foreground/80 max-w-3xl mx-auto">
-              Download a concise snapshot of my experience, education, and highlighted projects. The PDF is always up to
-              date so recruiters can quickly review the exact same information showcased on this site.
+              Download a concise snapshot of my experience, education, and
+              highlighted projects. The PDF is always up to date so recruiters
+              can quickly review the exact same information showcased on this
+              site.
             </p>
           </div>
           <Card className="p-6 sm:p-10 bg-card border-border shadow-xl">
             <div className="grid md:grid-cols-2 gap-8 items-start">
               <div className="space-y-6">
                 <div>
-                  <h3 className="text-2xl font-semibold text-primary mb-4">Highlights</h3>
+                  <h3 className="text-2xl font-semibold text-primary mb-4">
+                    Highlights
+                  </h3>
                   <ul className="space-y-4">
                     {resumeHighlights.map((highlight, index) => (
-                      <li key={index} className="flex items-start text-sm text-foreground/80">
-                        <CheckCircle2 className="text-primary mr-3 mt-0.5" size={20} />
+                      <li
+                        key={index}
+                        className="flex items-start text-sm text-foreground/80"
+                      >
+                        <CheckCircle2
+                          className="text-primary mr-3 mt-0.5"
+                          size={20}
+                        />
                         <span>{highlight}</span>
                       </li>
                     ))}
@@ -463,7 +506,11 @@ const Index = () => {
                     className="bg-primary text-primary-foreground hover:bg-primary/90 w-full sm:w-auto"
                     asChild
                   >
-                    <a href={resumeUrl} target="_blank" rel="noopener noreferrer">
+                    <a
+                      href={resumeUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       <FileText className="mr-2" size={18} />
                       View Resume
                     </a>
@@ -645,7 +692,7 @@ const Index = () => {
                 window.open(
                   "https://www.linkedin.com/in/thavamohan-thananchayan/",
                   "_blank",
-                  "noopener,noreferrer"
+                  "noopener,noreferrer",
                 )
               }
             >
