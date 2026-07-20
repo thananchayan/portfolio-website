@@ -48,7 +48,7 @@ const Index = () => {
   ];
   const resumeUrl = "/Thavamohan-Thananchayan-Resume.pdf";
   const resumeHighlights = [
-    "6+ months contributing Spring Boot and React features for enterprise projects at Invicta Innovations.",
+    "1 year plus contributing Spring Boot and React features for enterprise projects at Invicta Innovations.",
     "Final year blockchain platform with Ethereum, smart contracts, IPFS, and secure approval workflows.",
     "Hands-on machine learning work spanning TensorFlow/Keras CNNs, FastAPI services, and MLOps deployments.",
   ];
@@ -309,7 +309,7 @@ const Index = () => {
       title: "Software Engineer - Internship",
       company: "Invicta Innovations (Pvt) Ltd",
       location: "Jaffna, Sri Lanka",
-      period: "July 2024 - January 2025",
+      period: "July 2024 - July 2025",
       responsibilities: [
         "Developed and enhanced RESTful APIs using Spring Boot for key modules in a Hotel Management System and a Defect Tracker, implementing business logic and validation rules.",
         "Contributed to full-stack development on two enterprise projects, working on backend services with Spring Boot and frontend interfaces using ReactJS and React Native.",
