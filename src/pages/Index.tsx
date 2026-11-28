@@ -16,7 +16,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import profileImage from "@/assets/profile.jpg";
+import profileImage from "@/assets/profile-1.jpeg";
 import projectAlpha from "@/assets/project-alpha.jpg";
 import projectBeta from "@/assets/project-beta.jpg";
 import projectGamma from "@/assets/project-gamma.jpg";
@@ -35,6 +35,8 @@ import sevo from "@/assets/sevosmart.png";
 import resume from "@/assets/resume_analyzer.png";
 import devcric from "@/assets/cricket_dev.png";
 import messagapp from "@/assets/secure_message_app.png";
+import smartcart from "@/assets/smartcart_ai.png";
+import ride from "@/assets/ride_booking_app.png";
 
 const Index = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -107,7 +109,7 @@ const Index = () => {
     {
       title: "Crop Yield Prediction (3rd Year ML)",
       description:
-        "Built models to predict crop yield using crop type, country, rainfall, and temperature. Tuned Decision Tree Regressor (0.93) and SVM (0.95).",
+        "Built an end-to-end Crop Yield Prediction application using FastAPI, React, and Scikit-learn models (Decision Tree and SVM). Implemented model versioning, automated testing with Pytest, code quality checks with Ruff and Black, Docker containerization, GitHub Actions CI, and deployed versioned models through Hugging Face Model Hub and Hugging Face Spaces.",
       image: crop,
       tags: [
         "Machine Learning",
@@ -248,7 +250,7 @@ const Index = () => {
     {
       title: "AI‑Powered Resume Analyzer",
       description:
-        "FastAPI backend extracts PDF (pdfplumber), preprocesses (NLTK), and uses LoRA‑fine‑tuned Gemma‑3 (PEFT) to generate summaries, skills, and role; PostgreSQL persistence and React UI.",
+        "Developed a FastAPI backend to extract and preprocess PDF resumes using pdfplumber and NLTK, then generate summaries and insights with LoRA-fine-tuned Gemma-3 models. Implemented scoring and job-role classification with PostgreSQL and SQLAlchemy, built a React UI, containerized with Docker, and automated builds using GitHub Actions.",
       image: resume,
       tags: [
         "FastAPI",
@@ -291,33 +293,58 @@ const Index = () => {
       tags: ["Java", "Swing", "AES", "Sockets", "Security", "Multithreading"],
       sourceUrl: "#",
     },
+    {
+      title: "SmartCart AI – AI-Powered Shopping Copilot",
+      description:
+        "Developed an AI-assisted shopping application with a React and TypeScript frontend, Spring Boot backend, PostgreSQL database, and JWT-based authentication.",
+      image: smartcart,
+      tags: ["AI", "React", "TypeScript", "Spring Boot", "PostgreSQL", "JWT", "REST API"],
+      sourceUrl: "#",
+    },
+    {
+      title: "Ride Booking Application",
+      description:
+        "Built a full-stack ride-booking application as a technical assessment using Spring Boot REST APIs, React, PostgreSQL, Docker, and Swagger for API documentation.",
+      image: ride,
+      tags: ["React", "Spring Boot", "PostgreSQL", "Docker", "Swagger", "REST API"],
+      sourceUrl: "#",
+    },
   ];
 
-  const experience = [
-    {
-      title: "G.C.E A/L (Advanced Level)",
-      company: "Mu/Mallavi Central College National School",
-      location: "Mullaitivu, Sri Lanka",
-      period: "Completed 2019",
-      responsibilities: [
-        "Achieved an 'A' grade in Combined Mathematics.",
-        "Achieved an 'A' grade in Chemistry.",
-        "Achieved a 'B' grade in Physics.",
-      ],
-    },
-    {
-      title: "Software Engineer - Internship",
-      company: "Invicta Innovations (Pvt) Ltd",
-      location: "Jaffna, Sri Lanka",
-      period: "July 2024 - July 2025",
-      responsibilities: [
-        "Developed and enhanced RESTful APIs using Spring Boot for key modules in a Hotel Management System and a Defect Tracker, implementing business logic and validation rules.",
-        "Contributed to full-stack development on two enterprise projects, working on backend services with Spring Boot and frontend interfaces using ReactJS and React Native.",
-        "Implemented real-time notification features using WebSocket and secured endpoints with JWT-based Role-Based Access Control (RBAC) in the Semita Defect Tracker.",
-        "Actively participated in the full software development lifecycle, including bug fixing, database management with PostgreSQL, and resolving QA-raised defects to improve system stability.",
-      ],
-    },
-  ];
+const experience = [
+  {
+    title: "G.C.E A/L (Advanced Level)",
+    company: "Mu/Mallavi Central College National School",
+    location: "Mullaitivu, Sri Lanka",
+    period: "Completed 2019",
+    responsibilities: [
+      "Achieved an 'A' grade in Combined Mathematics.",
+      "Achieved an 'A' grade in Chemistry.",
+      "Achieved a 'B' grade in Physics.",
+    ],
+  },
+  {
+    title: "Associate Software Engineer",
+    company: "Dream Trillions",
+    location: "Sri Lanka",
+    period: "January 2026 - Present",
+    responsibilities: [
+      "Contributing to the development of a Worker-Finding platform, implementing frontend, backend, API, and database functionalities.",
+      "Collaborating on system design, feature development, testing, and debugging to build a reliable and scalable platform connecting customers with service providers.",
+    ],
+  },
+  {
+    title: "Software Engineer - Internship",
+    company: "Invicta Innovations (Pvt) Ltd",
+    location: "Jaffna, Sri Lanka",
+    period: "July 2024 - July 2025",
+    responsibilities: [
+      "Developed 35+ RESTful APIs using Spring Boot for Hotel Management and Defect Tracker modules, implementing business logic and validation rules.",
+      "Contributed to full-stack development across two enterprise applications, integrating Spring Boot backend services with ReactJS and React Native frontends.",
+      "Implemented WebSocket notifications and JWT-based Role-Based Access Control (RBAC), resolved 40+ QA-reported issues, and optimized PostgreSQL queries.",
+    ],
+  },
+];
 
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -437,7 +464,7 @@ const Index = () => {
               </h2>
               <p className="text-foreground/90 leading-relaxed">
                 As a dedicated student pursuing a B.Sc. in Computer Engineering
-                at the University of Ruhuna with a current GPA of 3.46, my
+                at the University of Ruhuna with a current GPA of 3.51, my
                 academic journey has fueled my passion for technology. I thrive
                 on turning complex problems into elegant solutions, particularly
                 in the realm of artificial intelligence.
